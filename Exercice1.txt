@@ -1,0 +1,7 @@
+| Numéro de ligne incorrect | Cause                                                |
+| --------------------------| ---------------------------------------------------- |
+|   07                      | Deuxième package → interdit                          |
+|   17                      | Troisième package → interdit                         |
+|   09                      | Classe Toto non importée                             |
+|   12                      | Accès illégal à `i` (default, packages différents)   |
+|   14                      | Redéfinition incorrecte : méthode doit être `public` |
